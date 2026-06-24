@@ -1,38 +1,40 @@
-# mini-property-listing
+# Homes & Beyond — mini-property-listing
 
-This template should help get you started developing with Vue 3 in Vite.
+A lightweight Vue 3 + Vite prototype for browsing short-term rental listings in Cape Town.
 
-## Recommended IDE Setup
+## Run this project
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+### 1. Install dependencies
 
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
+From the `mini-property-listing` folder:
 
 ```sh
+cd mini-property-listing
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+### 2. Start the development server
 
 ```sh
 npm run dev
 ```
 
-### Compile and Minify for Production
+Open the local URL shown in the terminal (usually `http://localhost:5173`).
+
+### 3. Build for production
 
 ```sh
 npm run build
 ```
+
+### 4. Preview the production build
+
+```sh
+npm run preview
+```
+
+## Notes
+
+- This app is built with Vue 3 and Vite.
+- It uses local property data for search, sort, and availability interactions.
+- No backend is required to run the prototype.
